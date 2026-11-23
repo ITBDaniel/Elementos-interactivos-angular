@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { GalleryComponent } from '../gallery-component/gallery-component';
 
 @Component({
-  imports: [],
+  imports: [GalleryComponent],
   selector: 'app-equipos',
   styleUrl: './equipos.css',
   templateUrl: './equipos.html',
