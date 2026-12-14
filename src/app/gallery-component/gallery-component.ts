@@ -1,13 +1,14 @@
 import { Component } from '@angular/core';
+import { Equipo, EquipoData } from '../equipo/equipo';
 
 @Component({
-  imports: [],
+  imports: [Equipo],
   selector: 'app-gallery-component',
   styleUrl: './gallery-component.css',
   templateUrl: './gallery-component.html',
 })
 export class GalleryComponent {
-  equipos = [
+  equipos: EquipoData[] = [
     { nombre: 'All Gamers Global', imagen: '/gallery/All Gamers Global.avif' },
     { nombre: 'Falcons', imagen: '/gallery/Falcons.avif' },
     { nombre: 'Faze Esports', imagen: '/gallery/Faze Esports.avif' },

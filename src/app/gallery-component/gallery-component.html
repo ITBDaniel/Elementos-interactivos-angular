@@ -5,18 +5,7 @@
 
   <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
     @for (equipo of equipos; track equipo.nombre) {
-      <article class="group overflow-hidden rounded-xl border border-slate-700 bg-slate-900 shadow-lg shadow-slate-950/30 transition-transform duration-300 hover:-translate-y-1 hover:border-yellow-500">
-        <img
-          [src]="equipo.imagen"
-          [alt]="equipo.nombre"
-          class="aspect-16/10 h-auto w-full object-contain p-4 transition-transform duration-300 group-hover:scale-105 sm:p-6"
-          loading="lazy"
-          decoding="async"
-        />
-        <h3 class="px-3 py-3 text-center text-base font-semibold text-slate-100 sm:text-lg">
-          {{ equipo.nombre }}
-        </h3>
-      </article>
+      <app-equipo [equipo]="equipo"></app-equipo>
     }
   </div>
 </section>
